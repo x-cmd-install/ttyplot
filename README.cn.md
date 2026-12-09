@@ -14,13 +14,13 @@ x install ttyplot
 
 ## 代码洞察
 
-合计: **1,603** 行代码（覆盖前 5 种语言、共 **7** 个文件）。
+合计: **2,003** 行代码（覆盖前 5 种语言、共 **8** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 1,408 | 66 | 77 | 2 |
+| C | 1,544 | 64 | 75 | 2 |
+| Sh | 277 | 50 | 36 | 3 |
 | Python | 106 | 18 | 43 | 1 |
-| Sh | 33 | 16 | 20 | 2 |
 | Yaml | 29 | 0 | 3 | 1 |
 | Makefile | 27 | 3 | 7 | 1 |
 
@@ -41,27 +41,47 @@ x install ttyplot
 
 ## 发布
 
-- **最新版本**: `1.7.6` (2026-07-14)
-- **最近提交**: 2026-10-04
+- **最新版本**: `1.9.1` (2026-12-09)
+- **最近提交**: 2026-12-09
+- **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 1,393 · **Fork**: 58 · **开放 issue**: 71 · **贡献者**: 16
+- **Star**: 1,393 · **Fork**: 57 · **开放 issue**: 71 · **贡献者**: 19
 
 ## 累计统计
 
-- **发布数**: 15 · **已合并 PR**: 122 · **开放 PR**: 5 · **已关闭 issue**: 64 · **开放 issue**: 7 · **提交数**: 528
+- **发布数**: 18 · **已合并 PR**: 127 · **开放 PR**: 0 · **已关闭 issue**: 66 · **开放 issue**: 5 · **提交数**: 549
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 1 | 3 | 0 | 0 | 6 |
-| last180d | 2026-06-11 | 3 | 2 | 5 | 0 | 1 | 23 |
-| 360d | 2025-12-13 | 3 | 6 | 5 | 1 | 2 | 30 |
-| last720d | 2024-12-18 | 4 | 12 | 5 | 1 | 2 | 80 |
+| 30d | 2026-11-09 | 3 | 1 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-10 | 3 | 2 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-10 | 3 | 4 | 0 | 0 | 0 | 20 |
+| last180d | 2026-06-12 | 6 | 7 | 0 | 0 | 1 | 39 |
+| 360d | 2025-12-14 | 6 | 11 | 0 | 1 | 2 | 46 |
+| last720d | 2024-12-19 | 7 | 17 | 0 | 1 | 2 | 101 |
+
+## Release 资产
+
+| 资产 | 大小 | 目标平台 |
+|------|-----:|----------|
+| [ttyplot-freebsd-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-freebsd-aarch64) | 267.7 KiB | `other` |
+| [ttyplot-freebsd-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-freebsd-x86_64) | 286.8 KiB | `other` |
+| [ttyplot-linux-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-aarch64) | 314.7 KiB | `native/linux/arm64` |
+| [ttyplot-linux-armhf](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-armhf) | 282.4 KiB | `native/linux/arm` |
+| [ttyplot-linux-armv7](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-armv7) | 237.2 KiB | `native/linux/arm` |
+| [ttyplot-linux-riscv64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-riscv64) | 287.4 KiB | `native/linux/riscv64` |
+| [ttyplot-linux-x86](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-x86) | 298.3 KiB | `other` |
+| [ttyplot-linux-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-x86_64) | 298.6 KiB | `native/linux/x64` |
+| [ttyplot-macos-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-macos-aarch64) | 89.3 KiB | `native/darwin/arm64` |
+| [ttyplot-macos-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-macos-x86_64) | 55.5 KiB | `native/darwin/x64` |
+| [ttyplot-netbsd-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-netbsd-aarch64) | 176.8 KiB | `other` |
+| [ttyplot-netbsd-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-netbsd-x86_64) | 172.4 KiB | `other` |
+| [ttyplot-openbsd-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-openbsd-aarch64) | 434.8 KiB | `other` |
+| [ttyplot-openbsd-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-openbsd-x86_64) | 427.1 KiB | `other` |
 
 ## 改进这些数据
 
@@ -72,4 +92,4 @@ ttyplot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T11:57:22Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T12:22:16Z._

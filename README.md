@@ -14,13 +14,13 @@ x install ttyplot
 
 ## Code insight
 
-Total: **1,603** lines of code across **7** files in the top 5 languages.
+Total: **2,003** lines of code across **8** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,408 | 66 | 77 | 2 |
+| C | 1,544 | 64 | 75 | 2 |
+| Sh | 277 | 50 | 36 | 3 |
 | Python | 106 | 18 | 43 | 1 |
-| Sh | 33 | 16 | 20 | 2 |
 | Yaml | 29 | 0 | 3 | 1 |
 | Makefile | 27 | 3 | 7 | 1 |
 
@@ -41,27 +41,47 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `1.7.6` (2026-07-14)
-- **Last commit**: 2026-10-04
+- **Latest**: `1.9.1` (2026-12-09)
+- **Last commit**: 2026-12-09
+- **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,393 · **Forks**: 58 · **Open issues**: 71 · **Contributors**: 16
+- **Stars**: 1,393 · **Forks**: 57 · **Open issues**: 71 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 122 · **Open PRs**: 5 · **Closed issues**: 64 · **Open issues**: 7 · **Commits**: 528
+- **Releases**: 18 · **Merged PRs**: 127 · **Open PRs**: 0 · **Closed issues**: 66 · **Open issues**: 5 · **Commits**: 549
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 1 | 3 | 0 | 0 | 6 |
-| last180d | 2026-06-11 | 3 | 2 | 5 | 0 | 1 | 23 |
-| 360d | 2025-12-13 | 3 | 6 | 5 | 1 | 2 | 30 |
-| last720d | 2024-12-18 | 4 | 12 | 5 | 1 | 2 | 80 |
+| 30d | 2026-11-09 | 3 | 1 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-10 | 3 | 2 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-10 | 3 | 4 | 0 | 0 | 0 | 20 |
+| last180d | 2026-06-12 | 6 | 7 | 0 | 0 | 1 | 39 |
+| 360d | 2025-12-14 | 6 | 11 | 0 | 1 | 2 | 46 |
+| last720d | 2024-12-19 | 7 | 17 | 0 | 1 | 2 | 101 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [ttyplot-freebsd-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-freebsd-aarch64) | 267.7 KiB | `other` |
+| [ttyplot-freebsd-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-freebsd-x86_64) | 286.8 KiB | `other` |
+| [ttyplot-linux-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-aarch64) | 314.7 KiB | `native/linux/arm64` |
+| [ttyplot-linux-armhf](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-armhf) | 282.4 KiB | `native/linux/arm` |
+| [ttyplot-linux-armv7](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-armv7) | 237.2 KiB | `native/linux/arm` |
+| [ttyplot-linux-riscv64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-riscv64) | 287.4 KiB | `native/linux/riscv64` |
+| [ttyplot-linux-x86](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-x86) | 298.3 KiB | `other` |
+| [ttyplot-linux-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-x86_64) | 298.6 KiB | `native/linux/x64` |
+| [ttyplot-macos-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-macos-aarch64) | 89.3 KiB | `native/darwin/arm64` |
+| [ttyplot-macos-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-macos-x86_64) | 55.5 KiB | `native/darwin/x64` |
+| [ttyplot-netbsd-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-netbsd-aarch64) | 176.8 KiB | `other` |
+| [ttyplot-netbsd-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-netbsd-x86_64) | 172.4 KiB | `other` |
+| [ttyplot-openbsd-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-openbsd-aarch64) | 434.8 KiB | `other` |
+| [ttyplot-openbsd-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-openbsd-x86_64) | 427.1 KiB | `other` |
 
 ## Improve this data
 
@@ -72,4 +92,4 @@ Install metadata for ttyplot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:57:21Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:22:15Z._
