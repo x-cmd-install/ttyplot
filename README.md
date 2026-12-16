@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 3 | 1 | 0 | 0 | 0 | 12 |
-| last60d | 2026-10-16 | 3 | 1 | 0 | 0 | 0 | 12 |
-| 90d | 2026-09-16 | 3 | 4 | 0 | 0 | 0 | 20 |
-| last180d | 2026-06-18 | 6 | 7 | 0 | 0 | 1 | 38 |
-| 360d | 2025-12-20 | 6 | 11 | 0 | 1 | 2 | 46 |
-| last720d | 2024-12-25 | 7 | 17 | 0 | 1 | 2 | 101 |
+| 30d | 2026-11-16 | 3 | 1 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-17 | 3 | 1 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-17 | 3 | 4 | 0 | 0 | 0 | 20 |
+| last180d | 2026-06-19 | 6 | 7 | 0 | 0 | 1 | 38 |
+| 360d | 2025-12-21 | 6 | 11 | 0 | 1 | 2 | 46 |
+| last720d | 2024-12-26 | 7 | 17 | 0 | 1 | 2 | 101 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for ttyplot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:42:49Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:28:57Z._
