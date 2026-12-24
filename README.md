@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,393 · **Forks**: 57 · **Open issues**: 71 · **Contributors**: 19
+- **Stars**: 1,393 · **Forks**: 58 · **Open issues**: 71 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 127 · **Open PRs**: 0 · **Closed issues**: 66 · **Open issues**: 5 · **Commits**: 549
+- **Releases**: 18 · **Merged PRs**: 127 · **Open PRs**: 1 · **Closed issues**: 66 · **Open issues**: 5 · **Commits**: 549
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 1 | 0 | 0 | 0 | 12 |
-| last60d | 2026-10-24 | 3 | 1 | 0 | 0 | 0 | 12 |
-| 90d | 2026-09-24 | 3 | 3 | 0 | 0 | 0 | 16 |
-| last180d | 2026-06-26 | 5 | 7 | 0 | 0 | 1 | 29 |
-| 360d | 2025-12-28 | 6 | 11 | 0 | 1 | 2 | 46 |
-| last720d | 2025-01-02 | 7 | 17 | 0 | 1 | 2 | 101 |
+| 30d | 2026-11-24 | 3 | 1 | 1 | 0 | 0 | 12 |
+| last60d | 2026-10-25 | 3 | 1 | 1 | 0 | 0 | 12 |
+| 90d | 2026-09-25 | 3 | 3 | 1 | 0 | 0 | 16 |
+| last180d | 2026-06-27 | 5 | 7 | 1 | 0 | 1 | 29 |
+| 360d | 2025-12-29 | 6 | 11 | 1 | 1 | 2 | 46 |
+| last720d | 2025-01-03 | 7 | 17 | 1 | 1 | 2 | 101 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for ttyplot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:30:37Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:35:30Z._
