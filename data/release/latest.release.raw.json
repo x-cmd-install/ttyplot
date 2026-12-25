@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 322296,
       "digest": "sha256:1f09951cfd14c87c0bd1a3fe63e68ed32eb897319bbeaba709cef1be0344739b",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-09T06:35:04Z",
       "updated_at": "2026-12-09T06:35:04Z",
       "browser_download_url": "https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-aarch64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 289216,
       "digest": "sha256:60e6960df5b008905c05af73bfac1b30c5d823cdc02e80c15958c44be4a23ac8",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-09T06:35:04Z",
       "updated_at": "2026-12-09T06:35:04Z",
       "browser_download_url": "https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-armhf"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 305800,
       "digest": "sha256:e9f87f0cc79bb20b2e7b763bf2130d25909df5d08a247b4da6877796e3ce1f9f",
-      "download_count": 43,
+      "download_count": 47,
       "created_at": "2026-12-09T06:35:05Z",
       "updated_at": "2026-12-09T06:35:05Z",
       "browser_download_url": "https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-linux-x86_64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 91440,
       "digest": "sha256:a2b832e13caded03011efa092a21eb2f1767242a56b2a9091ab281d704b6f81a",
-      "download_count": 15,
+      "download_count": 18,
       "created_at": "2026-12-09T07:29:34Z",
       "updated_at": "2026-12-09T07:29:35Z",
       "browser_download_url": "https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-macos-aarch64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 56864,
       "digest": "sha256:8fd5763c3c558dfae8772e46e23584248cb2e324aebea5d3d0bac3025f919020",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-09T07:29:34Z",
       "updated_at": "2026-12-09T07:29:35Z",
       "browser_download_url": "https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-macos-x86_64"
