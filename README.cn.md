@@ -57,12 +57,12 @@ x install ttyplot
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 1 | 1 | 0 | 0 | 12 |
-| last60d | 2026-10-28 | 3 | 1 | 1 | 0 | 0 | 12 |
-| 90d | 2026-09-28 | 3 | 2 | 1 | 0 | 0 | 16 |
-| last180d | 2026-06-30 | 5 | 7 | 1 | 0 | 1 | 29 |
-| 360d | 2026-01-01 | 6 | 11 | 1 | 1 | 2 | 46 |
-| last720d | 2025-01-06 | 7 | 17 | 1 | 1 | 2 | 101 |
+| 30d | 2026-11-28 | 3 | 1 | 1 | 0 | 0 | 11 |
+| last60d | 2026-10-29 | 3 | 1 | 1 | 0 | 0 | 12 |
+| 90d | 2026-09-29 | 3 | 2 | 1 | 0 | 0 | 13 |
+| last180d | 2026-07-01 | 5 | 7 | 1 | 0 | 1 | 27 |
+| 360d | 2026-01-02 | 6 | 11 | 1 | 1 | 2 | 46 |
+| last720d | 2025-01-07 | 7 | 17 | 1 | 1 | 2 | 101 |
 
 ## Release 资产
 
@@ -83,6 +83,24 @@ x install ttyplot
 | [ttyplot-openbsd-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-openbsd-aarch64) | 434.8 KiB | `other` |
 | [ttyplot-openbsd-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-openbsd-x86_64) | 427.1 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ttyplot) 上共有 **86** 个发行版报告此项目。**13** 个 ✅ 已是最新上游版本，**56** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.7.0` | ⚠️ outdated |
+| Debian 14 | `1.7.0` | ⚠️ outdated |
+| Debian 13 | `1.7.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.7.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.6.1` | ⚠️ outdated |
+| Homebrew | `1.9.1` | ✅ latest |
+| Fedora rawhide | `1.9.1` | ✅ latest |
+| Nix unstable | `1.9.1` | ✅ latest |
+| Void | `1.9.1` | ✅ latest |
+| Alpine edge | `1.7.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.9.1` | ✅ latest |
+
 ## 改进这些数据
 
 ttyplot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ttyplot` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -92,4 +110,4 @@ ttyplot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:18:30Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:13:51Z._
