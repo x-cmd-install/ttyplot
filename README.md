@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 1 | 1 | 0 | 0 | 11 |
-| last60d | 2026-10-30 | 3 | 1 | 1 | 0 | 0 | 12 |
-| 90d | 2026-09-30 | 3 | 2 | 1 | 0 | 0 | 13 |
-| last180d | 2026-07-02 | 5 | 7 | 1 | 0 | 1 | 27 |
-| 360d | 2026-01-03 | 6 | 11 | 1 | 1 | 2 | 46 |
-| last720d | 2025-01-08 | 7 | 17 | 1 | 1 | 2 | 101 |
+| 30d | 2026-11-30 | 3 | 1 | 1 | 0 | 0 | 11 |
+| last60d | 2026-10-31 | 3 | 1 | 1 | 0 | 0 | 12 |
+| 90d | 2026-10-01 | 3 | 2 | 1 | 0 | 0 | 13 |
+| last180d | 2026-07-03 | 5 | 7 | 1 | 0 | 1 | 27 |
+| 360d | 2026-01-04 | 6 | 11 | 1 | 1 | 2 | 46 |
+| last720d | 2025-01-09 | 7 | 17 | 1 | 1 | 2 | 101 |
 
 ## Release assets
 
@@ -83,24 +83,6 @@ Lowest-scoring checks:
 | [ttyplot-openbsd-aarch64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-openbsd-aarch64) | 434.8 KiB | `other` |
 | [ttyplot-openbsd-x86_64](https://github.com/tenox7/ttyplot/releases/download/1.9.1/ttyplot-openbsd-x86_64) | 427.1 KiB | `other` |
 
-## Distribution status
-
-Reported by **86** distros on [repology.org](https://repology.org/project/ttyplot). **13** are ✅ on the latest upstream release, **56** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.7.0` | ⚠️ outdated |
-| Debian 14 | `1.7.0` | ⚠️ outdated |
-| Debian 13 | `1.7.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.7.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.6.1` | ⚠️ outdated |
-| Homebrew | `1.9.1` | ✅ latest |
-| Fedora rawhide | `1.9.1` | ✅ latest |
-| Nix unstable | `1.9.1` | ✅ latest |
-| Void | `1.9.1` | ✅ latest |
-| Alpine edge | `1.7.6` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.9.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ttyplot lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ttyplot` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -110,4 +92,4 @@ Install metadata for ttyplot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:33:32Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:03:49Z._
